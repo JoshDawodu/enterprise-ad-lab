@@ -1,0 +1,14 @@
+Verification summary — December 2026
+This is a retrospective summary, not a raw terminal transcript.
+
+001 / Onboarding | Created four fictional users in their departmental OUs and assigned matching global security groups. | Group membership inspected in ADUC.
+002 / Sign-in failure | Sarah Mitchell: disabled, not locked out; password expired. Simulated approval obtained; account enabled. | Enabled=True; LockedOut=False; PasswordExpired=True. No client sign-in tested.
+003 / Share access | Daniel Brown: missing GG_Finance membership. Restored membership without altering folder ACLs. | Group membership restored; effective NTFS access checked.
+007 / Offboarding | Emily Taylor: simulated HR approval; disabled account and removed GG_Sales membership. Retained account. | Enabled=False; only Domain Users remained.
+
+ADUC unavailable | Inspected RSAT features; installed RSAT-ADDS-Tools. Confirmed dsa.msc opened.
+Incorrect IPv4 address | Corrected 192.168.100.10 to 192.168.200.10 and registered DNS; checked A record.
+Incorrect reverse zone | Recreated zone with correct 192.168.200 network ID and PTR; reverse lookup succeeded.
+DFS Replication warning | Investigated historical event 6016; SysVolCheck and Advertising passed. No newer warning reported; no repair claimed.
+
+Original photographs: 01 SMB permissions; 02 Sarah disabled; 03 Sarah enabled; 04 Emily offboarding. Other checks are described from the lab session, not independently captured here.
